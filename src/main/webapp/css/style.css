@@ -1,0 +1,36 @@
+.bg-custom{
+	 background-color: #ad1457;
+}
+.navbar-brand {
+    font-family: 'Zalando Sans Expanded', sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+    /* Soft pastel gradient */
+    background: linear-gradient(45deg, #ffb6c1, #ffc1e3, #ffe4e1); 
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    /* Gentle glow instead of heavy shadow */
+    text-shadow: 1px 1px 4px rgba(255,182,193,0.5);
+}
+
+
+.navbar .nav-item .nav-link{
+	font-size: 20px;
+	color: white
+	
+}
+.navbar-custom .nav-item:hover .nav-link{
+	background: white  ;
+	color: #880e4f;
+	border-radius: 30px;
+	
+}
+.btn{
+	background: white;
+	color: #880e4f;
+	border-radius: 30px;
+}
